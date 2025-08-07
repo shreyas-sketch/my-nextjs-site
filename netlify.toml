@@ -1,0 +1,7 @@
+[build]
+  command = "npm run build"
+  publish = ".next"               # ✅ Not dist — use .next for Next.js
+  functions = "netlify/functions"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
